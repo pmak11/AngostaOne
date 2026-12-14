@@ -1,6 +1,6 @@
 # Angosta One · Echelis Audio
 
-[Product page](https://www.echelisaudio.com/angosta-one) · [CAD views](https://github.com/Yruea/AngostaOne/tree/main/cad) · [Circuit boards](https://github.com/Yruea/AngostaOne/tree/main/pcb) · [Simulation code and data](https://github.com/Yruea/AngostaOne/tree/main/simulation)
+[Product page](https://www.echelisaudio.com/angosta-one) · [V4 CAD solids](cad/README.md) · [Circuit boards](https://github.com/Yruea/AngostaOne/tree/main/pcb) · [Simulation code and data](https://github.com/Yruea/AngostaOne/tree/main/simulation)
 
 Angosta One is a three-driver in-ear monitor that combines a dynamic bass driver, a balanced armature midrange driver and a piezoelectric MEMS tweeter. Our goal is to extend the upper treble while balancing all three drivers with a passive crossover.
 
